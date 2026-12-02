@@ -1,0 +1,15 @@
+{
+  "challenge_module": "AuditChallenge",
+  "solution_module": "AuditSolution",
+  "theorem_names": [
+    "PaperAudit.theorem_1_1",
+    "PaperAudit.exists_contraction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
